@@ -1,0 +1,13 @@
+party_id,party_name,party_abbr,ideology,leader,established_year,seats_2022,seats_fptp,seats_pr,seats_2017,vote_share_pr_2022,national_party,alliance_2022,key_strongholds,traditional_base
+1,Nepali Congress (NC),NC,"Centrist, Liberal Democracy",Sher Bahadur Deuba,1947,89,57,32,63,25.9,True,Democratic Left Alliance (leader),"Kathmandu, Western Hills, Far-Western","Urban middle class, Upper caste Hindus"
+2,CPN (Unified Marxist-Leninist),CPN-UML,"Communist, Left-wing",KP Sharma Oli,1991,78,44,34,121,24.1,True,UML Alliance (leader),"Eastern Nepal, Koshi Province","Rural peasants, Working class"
+3,CPN (Maoist Centre),CPN-MC,"Communist, Maoist",Pushpa Kamal Dahal (Prachanda),1994,32,18,14,53,10.6,True,Democratic Left Alliance,"Mid-Western Hills, Rolpa, Rukum","Former insurgents, Rural poor"
+4,Rastriya Swatantra Party (RSP),RSP,"Centrist, Anti-corruption, Youth-oriented",Ravi Lamichhane,2022,20,7,13,0,10.7,True,Independent,"Kathmandu Valley (4 seats), Chitwan","Urban youth, Educated middle class, First-time voters"
+5,Rastriya Prajatantra Party (RPP),RPP,"Royalist, Hindu state advocacy",Rajendra Lingden,1990,14,7,7,1,5.8,True,UML Alliance,"Kathmandu, Conservative areas","Pro-monarchy supporters, Conservative Hindus"
+6,Janata Samajbadi Party (JSP),JSP,"Madheshi rights, Federalism",Upendra Yadav,2020,12,8,4,0,4.2,True,UML Alliance,"Madhesh Province, Terai region","Madheshi community, Terai residents"
+7,CPN (Unified Socialist),CPN-US,"Communist, Left-wing",Madhav Kumar Nepal,2021,10,10,0,0,2.3,False,Democratic Left Alliance,"Rautahat, Eastern districts",Former UML supporters
+8,Janamat Party,Janamat,"Madheshi rights, Regional",CK Raut,2022,6,6,0,0,3.3,True,Independent,"Madhesh Province (Saptari, Siraha)","Madheshi youth, New political voice"
+9,Loktantrik Samajbadi Party,LSP,"Socialist, Madheshi rights",Mahantha Thakur,2020,4,4,0,0,1.8,False,Democratic Left Alliance,Madhesh Province,Traditional Madheshi voters
+10,Nagarik Unmukti Party,NUP,"Indigenous rights, Federalism",Ranjita Shrestha,2021,3,3,0,0,1.2,False,Independent,"Dhankuta, Koshi Province","Limbu community, Indigenous groups"
+11,Rastriya Janamorcha,RJM,"Left-wing, Socialist",Chitra Bahadur KC,2007,1,1,0,0,0.5,False,Democratic Left Alliance,Limited,Small leftist groups
+12,Independent Candidates,IND,Various,N/A,0,6,6,0,0,0.0,False,N/A,Various constituencies,Local issues
